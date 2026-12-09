@@ -1,0 +1,1 @@
+https://github.com/IgloBruh/slozhno-sosredotochitsya-ad.git
